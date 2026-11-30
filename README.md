@@ -1,18 +1,19 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=GenAI%20%7C%20Data%20Scientist&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=RAG%20%E2%80%A2%20AI%20Agents%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20MLOps&descAlignY=58&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=M.Tech%20Scholar%20%40%20NIT%20Rourkela&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=RAG%20%E2%80%A2%20AI%20Agents%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20MLOps&descAlignY=58&descSize=18" alt="banner" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Saurabh Singh</h1>
 
 <p align="center">
   <a href="https://github.com/saurabh-singh-chauhan1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=Building+RAG+pipelines+and+AI+agents;Turning+data+into+decisions;Python+%E2%80%A2+SQL+%E2%80%A2+LLMs+%E2%80%A2+MLOps;Always+learning+and+building+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=M.Tech+Scholar+%40+Smart+Automation+Lab%2C+NIT+Rourkela;Building+RAG+pipelines+and+AI+agents;Turning+data+into+decisions;Python+%E2%80%A2+SQL+%E2%80%A2+LLMs+%E2%80%A2+MLOps;Always+learning+and+building+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-Hey there! I'm a data scientist from Kanpur who enjoys turning messy data into clear answers and building
-AI systems that actually do things: RAG apps, multi-agent assistants, and end-to-end ML pipelines.
+Hey there! I'm an <b>M.Tech scholar</b> at the <b>Smart Automation Lab</b>, <b>National Institute of Technology (NIT) Rourkela</b>.
+I enjoy turning messy data into clear answers and building AI systems that actually do things:
+RAG apps, multi-agent assistants, and end-to-end ML pipelines.
 I like shipping projects, breaking them (by accident, of course), and figuring out how to make them better.
 </p>
 
@@ -29,6 +30,7 @@ I like shipping projects, breaking them (by accident, of course), and figuring o
 <tr>
 <td width="60%" valign="top">
 
+- 🎓 M.Tech Scholar at the **Smart Automation Lab, National Institute of Technology (NIT) Rourkela**
 - 🔭 Currently building a **7-project GenAI portfolio** (RAG + agents), starting with a **Multi-Agent Job Hunt Assistant**
 - 🌱 Learning **LangGraph, agent evaluation, and production RAG**
 - 💬 Ask me about **Data Science, Python, SQL, Machine Learning, and LLMs**
