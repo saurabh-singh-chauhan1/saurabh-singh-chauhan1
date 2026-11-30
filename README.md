@@ -33,6 +33,7 @@ I like shipping projects, breaking them (by accident, of course), and figuring o
 - 🌱 Learning **LangGraph, agent evaluation, and production RAG**
 - 💬 Ask me about **Data Science, Python, SQL, Machine Learning, and LLMs**
 - 📍 Based in **Kanpur, India**
+- 📫 How to reach me: **[saurabhchauhan6388@gmail.com](mailto:saurabhchauhan6388@gmail.com)**
 - ⚡ Fun fact: my favourite sport is wrestling with a stubborn dataset until it gives me what I need
 
 </td>
@@ -44,11 +45,18 @@ I like shipping projects, breaking them (by accident, of course), and figuring o
 
 <h3 align="left">🤝 Connect with me:</h3>
 <p align="left">
-  <!-- Replace the # in each href with your profile URL -->
-  <a href="#" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="#" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" alt="Kaggle" height="30" width="40" /></a>
-  <a href="#" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" height="30" width="30" /></a>
-  <a href="#" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="X / Twitter" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/saurabh-singh-chauhan1/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="30" width="40" /></a>
+  <a href="https://x.com/sschauhan_15" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="X / Twitter" height="30" width="40" /></a>
+  <a href="https://leetcode.com/u/ss_chauhan1819/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" height="30" width="30" /></a>
+  <a href="https://github.com/saurabh-singh-chauhan1" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" height="30" width="40" /></a>
+  <a href="mailto:saurabhchauhan6388@gmail.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Email" height="30" width="40" /></a>
+</p>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/saurabh-singh-chauhan1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/sschauhan_15"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://leetcode.com/u/ss_chauhan1819/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:saurabhchauhan6388@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 <h3 align="left">🛠️ Languages and Tools:</h3>
