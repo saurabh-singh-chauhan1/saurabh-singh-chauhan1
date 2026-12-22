@@ -30,7 +30,8 @@ I like shipping projects, breaking them (by accident, of course), and figuring o
 <td width="55%" valign="top">
 
 - 🎓 M.Tech Scholar at the **Smart Automation Lab, National Institute of Technology (NIT) Rourkela**
-- 🔭 Building an **11-project GenAI portfolio** (RAG + agents): **Job Hunt Assistant** and **AI Travel Planner** are live, with AI Recruiter, Content Repurposing Studio and a RAG Benchmark Lab on the way
+- 🔬 Researching **domain-adaptive object detection** for adverse conditions (fog, rain, snow, night)
+- 🔭 Worked on multiple projects on **AI agents** and **multi-agent systems**, from RAG assistants to agents that plan, research and check their own work
 - 🌱 Learning **LangGraph, agent evaluation, and production RAG**
 - 💬 Ask me about **Data Science, Python, SQL, Machine Learning, and LLMs**
 - 📍 Based in **Kanpur, India**
@@ -43,6 +44,21 @@ I like shipping projects, breaking them (by accident, of course), and figuring o
 </td>
 </tr>
 </table>
+
+<h3 align="left">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="" width="28" height="28" /> Research
+</h3>
+
+**Domain-Adaptive Object Detection for Adverse Conditions**
+
+Object detectors trained on clear-weather images often fail in fog, rain, snow or at night, and labelling data for every condition is expensive. My research focuses on adapting detectors to these conditions **without using any target-domain labels**.
+
+- **Contrastive feature alignment:** learning features that stay consistent across domains
+- **Adversarial domain adaptation:** reducing the gap between multiple domains at different feature scales
+- **Teacher–student self-training:** learning from pseudo-labels on unlabelled target images
+
+**Tools:** PyTorch, Faster R-CNN  
+**Interests:** domain adaptation, object detection, robust perception
 
 <h3 align="left">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="" width="28" height="28" /> Connect with me
